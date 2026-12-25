@@ -59,6 +59,7 @@ else:
 os.makedirs("level2", exist_ok=True)
 
 with open(os.path.join("level2", "key.txt"), "w") as f:
-    f.write("BjI52317uN&u*^Xn*pb8*NRC#3&XR0I@a3F5*4")
+    f.write("BjI52317uN&u*^Xn*pb8*NRC#3&XR0I@a3F5*4"\
+           "git https://github.com/AAKM12/shellbreak-3")
 
     
