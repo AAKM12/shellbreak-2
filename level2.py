@@ -55,6 +55,7 @@ else:
 
 
 
+
 os.makedirs("level2", exist_ok=True)
 
 with open(os.path.join("level2", "key.txt"), "w") as f:
